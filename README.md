@@ -2,6 +2,23 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.4.
 
+## Person Management System
+
+This application includes a Person Management feature that allows you to:
+- **List People**: View a table of all people fetched from the backend.
+- **Add Person**: Create a new person record.
+- **Edit Person**: Update an existing person's details.
+- **Delete Person**: Remove a person from the system.
+
+### Backend Requirement
+The application expects a backend server running at `http://localhost:5000` with the following API endpoints:
+- `GET /api/v1/person`: List all people
+- `POST /api/v1/person`: Create a new person
+- `PUT /api/v1/person/:id`: Update a person
+- `DELETE /api/v1/person/:id`: Delete a person
+
+**Note**: The backend must use MongoDB-style `_id` and the field `mobilenumber`.
+
 ## Development server
 
 To start a local development server, run:
